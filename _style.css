@@ -31,3 +31,5 @@ nav a{margin-right:20px;color:var(--ink2)}
 :lang(zh) p,:lang(zh) li{line-height:1.95}
 :lang(zh) h1{letter-spacing:.12em}
 @media (max-width:480px){.wrap{padding:48px 20px 72px}h1{font-size:29px}.card{padding:22px 20px}}
+
+.cover{display:block;width:100%;height:auto;border-radius:4px}header nav{margin:0 0 2rem}nav a[aria-current="page"]{font-weight:700}body{border-top:4px solid #742f3d}
